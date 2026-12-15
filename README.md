@@ -1,18 +1,10 @@
 # GenUI Hub kit
 
-Runnable code for [GenUI Hub](https://genuihub.vercel.app), an open knowledge
-hub for generative interfaces, built and managed by
-[Fantasy](https://fantasy.co).
+Runnable code developed for a workshop on generative interfaces originally led by Kathryn Hurchla at the Women Who Code Leadership Summit in 2026.
 
 **This is teaching code, not a framework.** Every file is meant to be read in
 one sitting, copied, and changed. There's nothing to install and nothing to
 import into your project.
-
-Start on the hub's [getting-started page](https://genuihub.vercel.app/start).
-Its four numbered steps walk through this repository, and every snippet on it
-links to the file here that it was taken from. Steps 1 and 2 get the code and
-serve it. Step 3 is `structured-data/`, step 4 is `webmcp/`, and each of those
-pages says which step it is.
 
 ## What's inside
 
@@ -29,7 +21,7 @@ pages says which step it is.
 
 ```bash
 # curl and tar ship with macOS, and with Windows 10 and newer.
-curl -L https://github.com/Fantasy-Interactive/genui-hub-kit/archive/refs/heads/main.zip -o kit.zip
+curl -L https://github.com/data-design-dimension/genui-hub-kit/archive/refs/heads/main.zip -o kit.zip
 tar -xf kit.zip
 cd genui-hub-kit-main
 ```
@@ -170,12 +162,6 @@ validates its data and then flashes empty while it renders it.
 | 4 | Only offer a retry that might work | `webmcp/errors.js` |
 
 Each file says in its own comments what it does and why it's shaped that way.
-What the four cost, what they buy, and the failures they come from are on the
-hub rather than repeated here, where the two copies would drift apart:
-mechanisms 1 and 2 in [step 3 of the getting-started
-page](https://genuihub.vercel.app/start#step-3), and 3 and 4 in [Speed, and
-what the person sees while they
-wait](https://genuihub.vercel.app/how-to#speed).
 
 ## Accuracy
 
@@ -192,8 +178,8 @@ isn't on the standards track.
 
 ## See a bug or something inaccurate?
 
-[Submit an issue](https://github.com/Fantasy-Interactive/genui-hub-kit/issues/new?template=bug.yml).
-Inaccuracies count: this is teaching code, so a sentence that is wrong does as
+[Submit an issue](https://github.com/Data-Design-Dimension/genui-hub-kit/issues/new?template=bug.yml).
+Inaccuracies count: this is teaching code, so a sentence that's wrong does as
 much damage as a function that is. The form asks how you got the code and how
 you opened the page, because those two answers explain most of what goes wrong.
 
